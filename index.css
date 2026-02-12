@@ -1,0 +1,29 @@
+html {
+  font-size: 20px;
+}
+body{
+  background-image: url(Img.index/fight_club_vector.jpg);
+  background-size: 800px;
+  background-attachment: scroll;
+}
+h1{
+   font-size: clamp(24px, 5vw, 84px);
+   color: aqua;
+}
+h2{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: crimson;
+}
+#luta {
+  color: red;
+  font-style: normal; /* remove o itálico do <em> */
+}
+#menu{
+  color: red;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: clamp(25px, 3vw, 35px);
+  background-color: rgb(220, 196, 226);
+  width: 15%;
+  padding-right:1px;
+
+}
